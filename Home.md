@@ -1,1 +1,1 @@
-Welcome to the MAHAndroidUpdater wiki!
+Welcome to the AndroidAppUpdater wiki!
